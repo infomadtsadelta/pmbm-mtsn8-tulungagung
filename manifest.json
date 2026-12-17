@@ -1,0 +1,18 @@
+{
+  "name": "PMBM MTsN 8 Tulungagung",
+  "short_name": "PMBM MTsN 8",
+  "description": "Aplikasi Penerimaan Murid Baru Madrasah MTsN 8 Tulungagung — Kementerian Agama RI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F9F8",
+  "theme_color": "#1B6B4F",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%231B6B4F'/%3E%3Cpath d='M96 40L36 70l60 30 60-30-60-30z' fill='%23FFFFFF'/%3E%3Cpath d='M56 88v38c0 12 18 22 40 22s40-10 40-22V88l-40 20-40-20z' fill='%23EAF4F0'/%3E%3Crect x='148' y='74' width='8' height='52' rx='4' fill='%23FDC571'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
